@@ -1,3 +1,4 @@
 .env
 .venv/
-.idea/S
+.idea/
+.git/
